@@ -100,8 +100,13 @@ The starter dataset includes PM-KISAN, National Scholarship Portal and Ayushman 
 
 ## LLM and RAG setup
 
-The app works without an LLM key: it searches the local RAG store and returns the best matching official-source extract. To enable grounded LLM answers, copy `.env.example` to `.env` and set `OPENAI_API_KEY`. The answer is then generated only from retrieved scheme/PDF context and returns source URLs in the UI. Never include citizen documents or identity numbers in LLM prompts.
+The app works without an LLM key: it searches the local RAG store and returns the best matching official-source extract.
 
+To enable grounded LLM answers, copy `.env.example` to `.env` and set your Gemini API key:
+
+```env
+GOOGLE_API_KEY=your_gemini_api_key
+MODEL=gemini-2.5-flash
 ## Suggested future additions
 
 1. Government-PDF ingestion with RAG and citation-level answers.
